@@ -1,0 +1,7 @@
+{
+  "name": "Sale Studio Corporation System ERP",
+  "description": "Professional ERP system for managing Pakistani Bike Committees (Lucky Kametti) with member registration, guarantor tracking, installment management, and lucky draw features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
